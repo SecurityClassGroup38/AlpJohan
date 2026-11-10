@@ -40,6 +40,17 @@ CREATE TABLE users (
     password TEXT NOT NULL
 );
 
+INSERT INTO notes VALUES (
+    NULL,
+    99999999,
+    'founders',
+    '2026-11-10 12:02:10',
+    'Good luck finding the vulnerabilities :)',
+    00000000,
+    1,
+    0,
+    ''
+);
 """)
 
 
